@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="5dp"
+    android:background="#F5F5F5">
+
+    <TextView android:id="@+id/tvTenHV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"/>
+
+    <TextView android:id="@+id/tvChiTietHV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mã HV | SĐT | Khóa"/>
+</LinearLayout>
